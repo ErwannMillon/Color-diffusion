@@ -1,5 +1,8 @@
 # Color Diffusion
 Using diffusion models to colorize black and white images.
+
+By [Erwann Millon](https://erwann.ai/)
+
 <div>
 <img src="https://github.com/ErwannMillon/Color-diffusion/blob/main/visualization/inference/total_1.gif" width="128" height="128"/>
 <img src="https://github.com/ErwannMillon/Color-diffusion/blob/main/visualization/inference/total_2.gif" width="128" height="128"/>
